@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticketmundo | Crejohn Design</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-lightBg text-zinc-900 bg-mesh antialiased min-h-screen flex flex-col justify-between selection:bg-[#FFB605] selection:text-zinc-900">
+
+    <header class="fixed top-0 left-0 w-full z-50 nav-glass border-b border-zinc-200/80">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="group flex items-center gap-3 text-lg font-bold tracking-tight text-zinc-900 transition-opacity hover:opacity-80">
+                <img src="crejohn_design.avif" alt="Crejohn Design" class="h-12 w-auto object-contain">
+            </a>
+
+            <nav class="hidden md:flex items-center gap-4 text-sm font-medium tracking-wide md:ml-auto">
+                <div role="group" class="hidden md:inline-flex items-center gap-1 px-2.5 py-1 text-xs font-semibold tracking-wide" aria-label="Language: English / Español" title="English / Español">
+                    <span role="img" aria-label="English (current)" aria-current="true" title="English"><img src="flag-usa.svg" alt="" class="h-4 w-5 rounded-[2px]"></span>
+                    <a href="spanish/project-ticketmundo.html" aria-label="Español" title="Español" class="text-zinc-500 opacity-50 transition-colors hover:text-zinc-900"><img src="flag-spain.svg" alt="" class="h-4 w-5 rounded-[2px]"></a>
+                </div>
+                <a href="index.html" class="text-zinc-900 font-semibold transition-colors hover:text-[#FFB605]">Projects</a>
+                <span class="text-zinc-300 select-none" aria-hidden="true">|</span>
+                <a href="about.html" class="text-zinc-600 hover:text-[#FFB605] transition-colors">About</a>
+                <span class="text-zinc-300 select-none" aria-hidden="true">|</span>
+                <a href="contact.html" class="text-zinc-600 hover:text-[#FFB605] transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center space-x-4 md:ml-8">
+                <div role="group" class="inline-flex md:hidden items-center gap-1 px-2.5 py-1 text-xs font-semibold tracking-wide" aria-label="Language: English / Español" title="English / Español">
+                    <span role="img" aria-label="English (current)" aria-current="true" title="English"><img src="flag-usa.svg" alt="" class="h-4 w-5 rounded-[2px]"></span>
+                    <a href="spanish/project-ticketmundo.html" aria-label="Español" title="Español" class="text-zinc-500 opacity-50 transition-colors hover:text-zinc-900"><img src="flag-spain.svg" alt="" class="h-4 w-5 rounded-[2px]"></a>
+                </div>
+                <a href="https://www.linkedin.com/in/crejohn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="hidden sm:inline-flex w-[26px] h-[26px] items-center justify-center rounded-[4px] text-base bg-[#0A66C2] text-white hover:text-[#FFB605] border border-[#0A66C2] transition-colors">
+                    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden text-zinc-700 hover:text-zinc-900 p-2 cursor-pointer">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden border-b border-zinc-200 bg-white/95 px-6 py-6 space-y-4 shadow-lg">
+            <a href="index.html" class="block text-lg font-medium text-zinc-950 hover:text-[#FFB605] py-1">Projects</a>
+            <a href="about.html" class="block text-lg font-medium text-zinc-700 hover:text-[#FFB605] py-1">About</a>
+            <a href="contact.html" class="block text-lg font-medium text-zinc-700 hover:text-[#FFB605] py-1">Contact</a>
+            <a href="https://www.linkedin.com/in/crejohn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="inline-flex mt-2 w-[26px] h-[26px] items-center justify-center rounded-[7px] text-base bg-[#0A66C2] text-white hover:text-[#FFB605] font-bold transition-colors"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-28 sm:pt-36 pb-12">
+        <section class="max-w-7xl mx-auto px-6 py-8 lg:py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-10 lg:gap-16 items-end">
+                <div class="space-y-7">
+                    <a href="index.html#work" class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-500 hover:text-[#FFB605] transition-colors">
+                        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                        Back to projects
+                    </a>
+                    <div class="space-y-4">
+                        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05]">Ticketmundo</h1>
+                        <p class="max-w-2xl text-lg text-zinc-600 font-light leading-relaxed">Venue map systems, modular templates, and remote graphic production</p>
+                    </div>
+                </div>
+
+                <dl class="grid grid-cols-1 sm:grid-cols-3 gap-x-8 gap-y-6 border-t border-zinc-300 pt-6 text-sm">
+                    <div>
+                        <dt class="text-xs uppercase tracking-widest text-zinc-400">Company</dt>
+                        <dd class="mt-2 font-normal text-zinc-600">Ticketmundo, C.A.</dd>
+                    </div>
+                    <div>
+                        <dt class="text-xs uppercase tracking-widest text-zinc-400">Industry</dt>
+                        <dd class="mt-2 font-normal text-zinc-600">Entertainment, Live Events &amp; Ticketing</dd>
+                    </div>
+                    <div>
+                        <dt class="text-xs uppercase tracking-widest text-zinc-400">Role</dt>
+                        <dd class="mt-2 font-normal text-zinc-600">Senior Graphic Designer</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="w-full">
+            <div class="project-hero-frame overflow-hidden bg-zinc-100 shadow-sm">
+                <img src="images/ticketmundo/ticketmundo - hero.avif" alt="Ticketmundo project cover" class="w-full h-full object-cover">
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-12 lg:py-16 border-t border-zinc-200">
+            <div class="max-w-7xl mx-auto space-y-6 text-zinc-600 font-light leading-relaxed">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-zinc-500">The context</span>
+                    <h2 class="mt-4 text-2xl font-bold text-zinc-900">Operational gap following internal restructuring</h2>
+                </div>
+                <p>After a corporate restructuring eliminated the marketing coordination and community management roles, I took over the company's full visual operation. I became solely responsible for creating graphics for events and sales platforms, from adapting venue layouts to digital campaigns, print, point-of-sale materials, and social media, while keeping operations running smoothly during the shift to remote work.</p>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-12 lg:py-16 border-t border-zinc-200">
+            <div class="max-w-7xl mx-auto mb-10 space-y-6 text-zinc-600 font-light leading-relaxed">
+                <span class="text-xs font-mono uppercase tracking-widest text-zinc-500">The execution</span>
+                <h2 class="text-2xl font-bold leading-tight text-zinc-900">Design for events, platforms, and points of sale</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <div class="border-l-2 border-[#FFB605] pl-5 bg-white/40 p-5 rounded-r-xl">
+                    <h3 class="font-semibold text-zinc-900">Venue map accuracy</h3>
+                    <p class="mt-3 text-zinc-600 font-light leading-relaxed">I turned space sketches and architectural plans into clean, lightweight vector seating maps for online ticket sales, making seat selection easier and lowering the risk of mismatches between the layout and the box office.</p>
+                </div>
+                <div class="border-l-2 border-zinc-900 pl-5 bg-white/40 p-5 rounded-r-xl">
+                    <h3 class="font-semibold text-zinc-900">Standardizing assets and partner brands</h3>
+                    <p class="mt-3 text-zinc-600 font-light leading-relaxed">I built reusable templates for promoter materials and unified third-party assets with mismatched styles, keeping a consistent look without slowing down turnaround times.</p>
+                </div>
+                <div class="border-l-2 border-[#FFB605] pl-5 bg-white/40 p-5 rounded-r-xl">
+                    <h3 class="font-semibold text-zinc-900">Venue and point-of-sale rollout</h3>
+                    <p class="mt-3 text-zinc-600 font-light leading-relaxed">Working alongside internal teams, I defined signage and layouts for physical ticket outlets, designed booths, banners, and promotional materials, and put together budget estimates to carry them out.</p>
+                </div>
+            </div>
+            <div class="mt-14 overflow-hidden rounded-2xl bg-white">
+                <img data-gallery="operation" src="images/ticketmundo/operational-framework_ticketmundo.avif" alt="System Architecture: Design Operations Workflow" class="w-full h-auto object-contain cursor-pointer">
+                <img data-gallery="operation" src="images/ticketmundo/modular-grid-_ticketmundo_.avif" alt="Modular Template System: Multi-Format Layouts" class="hidden">
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-12 lg:py-16 border-t border-zinc-200">
+            <div class="max-w-7xl mx-auto mb-10 space-y-6 text-zinc-600 font-light leading-relaxed">
+                <span class="text-xs font-mono uppercase tracking-widest text-zinc-500">The operation / Operational workflow</span>
+                <h2 class="text-2xl font-bold leading-tight text-zinc-900">Structure of inputs, system, and outputs</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <div class="border-l-2 border-[#FFB605] pl-5 bg-white/40 p-5 rounded-r-xl">
+                    <h3 class="font-semibold text-zinc-900">Inputs</h3>
+                    <p class="mt-3 text-zinc-600 font-light leading-relaxed">Third-party assets, venues and logistics, event dates.</p>
+                </div>
+                <div class="border-l-2 border-zinc-900 pl-5 bg-white/40 p-5 rounded-r-xl">
+                    <h3 class="font-semibold text-zinc-900">System</h3>
+                    <p class="mt-3 text-zinc-600 font-light leading-relaxed">Modular templates, seating matrices, and layouts.</p>
+                </div>
+                <div class="border-l-2 border-[#FFB605] pl-5 bg-white/40 p-5 rounded-r-xl">
+                    <h3 class="font-semibold text-zinc-900">Outputs</h3>
+                    <p class="mt-3 text-zinc-600 font-light leading-relaxed">Ticketing platforms, print and point-of-sale materials, digital campaigns, and social media.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-6 py-12 lg:py-16 border-t border-zinc-200">
+            <div class="max-w-7xl mx-auto mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-zinc-500">The Outcome</span>
+                <h2 class="mt-4 text-2xl font-bold text-zinc-900">Business continuity for events and remote transition</h2>
+                <p class="mt-6 max-w-4xl text-zinc-600 font-light leading-relaxed">I built a steady, adaptable production workflow that kept Ticketmundo's campaigns, venue maps, and event launches moving forward through the restructuring and remote transition, maintaining visual quality and operational order across every deliverable.</p>
+            </div>
+
+            <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl bg-white">
+                    <img data-gallery="outcome" src="images/ticketmundo/production-output_ticketmundo.avif" alt="Production Deliverables: Spatial Maps & Campaign Assets" class="w-full h-full object-cover cursor-pointer">
+                    <img data-gallery="outcome" src="images/ticketmundo/production-output-_ticketmundo_a.avif" alt="Live Web App: Interactive Spatial Mapping" class="hidden">
+                    <img data-gallery="outcome" src="images/ticketmundo/production-output-_ticketmundo_b.avif" alt="Live Web App: Order Summary & Confirmation" class="hidden">
+                    <img data-gallery="outcome" src="images/ticketmundo/production-output-_ticketmundo_c.avif" alt="Live Web App: Secure Payment & Final Checkout" class="hidden">
+                    <img data-gallery="outcome" src="images/ticketmundo/production-output-_ticketmundo_d.avif" alt="Live Web App: Successful Checkout & Digital Ticket" class="hidden">
+                </div>
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl bg-white">
+                    <img data-gallery="outcome" src="images/ticketmundo/instagram_post_ticketmundo.avif" alt="Instagram post" class="w-full h-full object-cover cursor-pointer">
+                </div>
+                <div class="aspect-[4/3] overflow-hidden rounded-2xl bg-white">
+                    <img data-gallery="outcome" src="images/ticketmundo/vertical_banner (ticketmundo).avif" alt="Vertical banner" class="w-full h-full object-cover cursor-pointer">
+                </div>
+            </div>
+            <div class="mt-6 overflow-hidden rounded-2xl bg-white">
+                <img data-gallery="outcome" src="images/ticketmundo/ticket_ticketmundo_cover.avif" data-gallery-source="images/ticketmundo/ticket_ticketmundo.avif" alt="Ticketmundo ticket design" class="w-full h-auto object-contain cursor-pointer">
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-12 bg-[#FFB605] border-t border-amber-400 text-zinc-900">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-xs font-mono">
+            <div class="font-bold tracking-wide">
+                © <span id="year">2026</span> Crejohn Design. All Rights Reserved.
+            </div>
+            <div class="opacity-80">
+                Based in Caracas / Venezuela
+            </div>
+        </div>
+    </footer>
+
+    <div id="image-gallery-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 modal-fade opacity-0 pointer-events-none bg-zinc-950/80 backdrop-blur-md" role="dialog" aria-modal="true" aria-label="Image gallery">
+        <div class="relative w-full max-w-6xl max-h-[92vh] bg-white rounded-xl overflow-hidden shadow-2xl">
+            <button id="gallery-close" type="button" aria-label="Close gallery" class="gallery-control absolute top-4 right-4 z-10 w-8 h-8 bg-transparent flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg" aria-hidden="true"></i>
+            </button>
+            <button id="gallery-fullscreen" type="button" aria-label="View image fullscreen" title="View image fullscreen" class="gallery-control absolute top-4 right-10 z-10 w-8 h-8 bg-transparent flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-expand text-sm" aria-hidden="true"></i>
+            </button>
+            <div class="relative w-full bg-zinc-950 flex items-center justify-center min-h-[45vh] max-h-[75vh] overflow-hidden">
+                <img id="gallery-image" src="" alt="" class="block w-full h-auto max-w-none object-contain">
+                <button id="gallery-prev" type="button" aria-label="Previous image" class="gallery-control absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-transparent flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-solid fa-angle-left text-3xl" aria-hidden="true"></i>
+                </button>
+                <button id="gallery-next" type="button" aria-label="Next image" class="gallery-control absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-transparent flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-solid fa-angle-right text-3xl" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="flex items-center justify-center gap-4 px-5 py-4">
+                <div class="flex-1 min-w-0 text-center">
+                    <p id="gallery-caption" class="text-sm text-zinc-700 truncate"></p>
+                    <p id="gallery-counter" class="mt-1 text-xs font-mono text-zinc-400"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button id="scroll-to-top" type="button" aria-label="Move to top" title="Move to top" class="scroll-top-button" aria-hidden="true">
+        <i class="fa-solid fa-angle-up" aria-hidden="true"></i>
+    </button>
+
+</body>
+</html>
